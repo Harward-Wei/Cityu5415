@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/card_background"
+    android:padding="16dp"
+    android:layout_marginBottom="8dp">
+
+    <TextView
+        android:id="@+id/achievementTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="成就标题"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#2E7D32" />
+
+    <TextView
+        android:id="@+id/achievementDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="成就描述"
+        android:textSize="14sp"
+        android:textColor="#546E7A"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/achievementStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="未解锁"
+        android:textSize="12sp"
+        android:textColor="#F44336"
+        android:layout_marginTop="8dp"
+        android:visibility="visible" />
+
+    <TextView
+        android:id="@+id/achievementUnlocked"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="✓ 已解锁"
+        android:textSize="12sp"
+        android:textColor="#4CAF50"
+        android:layout_marginTop="8dp"
+        android:visibility="gone" />
+
+</LinearLayout>
